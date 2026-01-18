@@ -1,0 +1,13 @@
+{
+  "malicious_ips": [
+    "203.0.113.10",
+    "198.51.100.77"
+  ],
+  "targeted_accounts": [
+    "admin",
+    "root"
+  ],
+  "log_source": "logs/auth.log",
+  "incident_type": "SSH brute-force attempt"
+}
+
